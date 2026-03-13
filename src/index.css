@@ -10,3 +10,39 @@ body {
   background-color: rgb(23, 23, 23);
   color: white;
 }
+
+.card {
+
+  height: 600px;
+  padding: 1rem;
+  width: calc((100% - 4rem) / 4);
+  background-color: rgb(84, 84, 84);
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+
+}
+
+.flexbox {
+  display: flex;
+
+}
+
+.flexwrap {
+  flex-wrap: wrap;
+}
+
+.gap1 {
+  gap: 1rem;
+}
+
+img {
+  align-items: center;
+  background-color: white;
+  padding: 5px;
+  object-fit: cover;
+  height: 300px;
+  width: 200px;
+}
